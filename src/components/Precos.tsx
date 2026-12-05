@@ -20,9 +20,9 @@ export default function Precos() {
         </div>
       </div>
 
-      <Revelar className="mt-16 grid gap-px bg-linha md:grid-cols-3">
+      <Revelar className="mt-16 grid gap-6 md:grid-cols-3">
         {planos.map((p) => (
-          <div key={p.titulo} className={`relative flex flex-col p-8 ${p.destaque ? "bg-brasa text-tinta" : "bg-tinta"}`}>
+          <div key={p.titulo} className={`relative flex flex-col border p-8 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.85)] transition-transform duration-500 hover:-translate-y-1 ${p.destaque ? "border-brasa bg-brasa text-tinta shadow-[0_24px_60px_-20px_rgba(255,77,28,0.45)]" : "border-linha bg-tinta-2"}`}>
             {p.destaque && <span className="rotulo absolute right-6 top-6 border border-tinta px-2 py-1">Mais pedido</span>}
             <p className="font-display text-2xl font-semibold">{p.titulo}</p>
             <p className={`rotulo mt-6 ${p.destaque ? "text-tinta/70" : "text-cinza"}`}>a partir de</p>
@@ -46,9 +46,9 @@ export default function Precos() {
 
       <Revelar className="mt-16 border-t border-linha pt-10">
         <p className="rotulo mb-6 text-cinza">Formas de pagamento</p>
-        <div className="grid gap-px bg-linha sm:grid-cols-3">
+        <div className="grid gap-6 sm:grid-cols-3">
           {formasPagamento.map(([t, d]) => (
-            <div key={t} className="bg-tinta p-6">
+            <div key={t} className="border border-linha bg-tinta-2 p-6 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.85)]">
               <p className="font-display text-xl font-semibold">{t}</p>
               <p className="mt-2 text-papel/65">{d}</p>
             </div>
