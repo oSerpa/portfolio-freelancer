@@ -2,6 +2,9 @@
 
 export const tiposProjeto = ["Landing Page", "Site", "App", "Outro"] as const;
 
+// Começo da descrição que o botão "Quero um assim" dos modelos preenche no formulário.
+export const PREFIXO_MODELO = "Quero algo parecido com o modelo";
+
 export type Orcamento = {
   nome: string;
   email: string;
