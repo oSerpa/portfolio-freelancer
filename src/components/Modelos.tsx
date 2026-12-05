@@ -93,7 +93,6 @@ export default function Modelos() {
                   <p className="rotulo text-cinza">0{i + 1} · {m.segmento}</p>
                   <h3 className="font-display mt-2 text-2xl font-semibold">{m.nome}</h3>
                   <p className="mt-2 text-sm text-papel/60">{m.descricao}</p>
-                  <p className="rotulo mt-3 text-papel/50">{m.tecnologias.join(" / ")}</p>
                 </div>
                 <Link href={m.href ?? "#"} aria-label={`Abrir ${m.nome}`} className="flex h-11 w-11 shrink-0 items-center justify-center border border-linha transition group-hover:border-brasa group-hover:bg-brasa group-hover:text-tinta">↗</Link>
               </div>
