@@ -154,9 +154,9 @@ export default function FormularioInteligente() {
             <motion.div animate={{ width: `${(preenchidos / total) * 100}%` }} className="h-full bg-brasa" />
           </div>
           <ul className="mt-5 space-y-1.5 text-xs text-papel/60">
-            <li>Máscara automática no CPF, celular e CEP</li>
-            <li>CPF conferido pelos dígitos verificadores</li>
-            <li>Endereço preenchido pelo CEP</li>
+            <li>Pontos e traços entram sozinhos</li>
+            <li>Avisa na hora se o CPF estiver errado</li>
+            <li>Digitou o CEP, o endereço aparece</li>
           </ul>
         </div>
         <div className="space-y-2">

@@ -26,22 +26,10 @@ export default function BotaoWhatsApp() {
   const [msg, setMsg] = useState("Olá! Vi o site e quero agendar um horário.");
   const [cor, setCor] = useState(cores[0]);
   const [aberto, setAberto] = useState(true);
-  const [copiado, setCopiado] = useState(false);
 
   const digitos = fone.replace(/\D/g, "");
   const valido = digitos.length >= 10;
   const link = `https://wa.me/55${digitos}?text=${encodeURIComponent(msg)}`;
-  const codigo = `<a href="${link}" target="_blank" class="botao-whatsapp">Fale conosco</a>`;
-
-  async function copiar() {
-    try {
-      await navigator.clipboard.writeText(codigo);
-      setCopiado(true);
-      setTimeout(() => setCopiado(false), 1800);
-    } catch {
-      /* navegador sem permissão para a área de transferência */
-    }
-  }
 
   const campo = "w-full border border-linha bg-tinta px-3 py-2.5 text-sm outline-none transition focus:border-brasa";
 
@@ -107,13 +95,13 @@ export default function BotaoWhatsApp() {
           </motion.button>
         </div>
 
-        <div className="flex min-w-0 flex-col border border-linha bg-tinta">
-          <div className="flex items-center justify-between border-b border-linha px-4 py-3">
-            <span className="rotulo text-cinza">Link gerado</span>
-            <button onClick={copiar} className="font-mono text-xs text-brasa hover:underline">{copiado ? "copiado ✓" : "copiar código"}</button>
-          </div>
-          <pre className="flex-1 overflow-auto whitespace-pre-wrap break-all p-4 font-mono text-xs leading-relaxed text-cinza">{codigo}</pre>
-          <a href={valido ? link : undefined} target="_blank" rel="noopener noreferrer" className={`m-4 mt-0 block bg-brasa py-3 text-center text-sm font-semibold text-tinta ${valido ? "" : "pointer-events-none opacity-50"}`}>
+        <div className="flex flex-col justify-between gap-6 border border-linha bg-tinta p-5">
+          <ul className="space-y-2 text-sm text-papel/65">
+            <li>O cliente toca no botão e já cai na conversa com você.</li>
+            <li>A mensagem chega pronta, sem ele precisar digitar nada.</li>
+            <li>Fica visível em todas as páginas, sem atrapalhar a leitura.</li>
+          </ul>
+          <a href={valido ? link : undefined} target="_blank" rel="noopener noreferrer" className={`block bg-brasa py-3 text-center text-sm font-semibold text-tinta ${valido ? "" : "pointer-events-none opacity-50"}`}>
             Testar no meu WhatsApp ↗
           </a>
         </div>
