@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import Logo from "./Logo";
-import Relogio from "./Relogio";
 import { navegacao, site } from "@/data/site";
 
 export default function Header() {
@@ -50,7 +49,7 @@ export default function Header() {
             const ativo = item.href === `#${atual}`;
             return (
               <a key={item.href} href={item.href} className={`rotulo group relative transition-colors hover:text-papel ${ativo ? "text-papel" : "text-cinza"}`}>
-                <span className={`mr-1.5 ${ativo ? "text-brasa" : "text-cinza/50"}`}>0{i + 1}</span>
+                <span className={`mr-1.5 ${ativo ? "text-brasa" : "text-cinza/70"}`}>0{i + 1}</span>
                 {item.label}
                 <span className={`absolute -bottom-1 left-0 h-px w-full bg-brasa transition-transform duration-300 ${ativo ? "scale-x-100" : "origin-right scale-x-0 group-hover:origin-left group-hover:scale-x-100"}`} />
               </a>
@@ -58,7 +57,7 @@ export default function Header() {
           })}
         </nav>
         <div className="rotulo hidden items-center gap-2 text-cinza xl:flex">
-          {site.cidade} <Relogio />
+          {site.cidade}
         </div>
         <button onClick={() => setAberto(!aberto)} className="rotulo lg:hidden" aria-expanded={aberto}>
           {aberto ? "Fechar" : "Menu"}

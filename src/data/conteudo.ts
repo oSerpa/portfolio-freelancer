@@ -92,14 +92,14 @@ export const formasPagamento = [
 // O que acontece depois da entrega.
 export const posEntrega = [
   ["Manutenção grátis no 1º mês", "Ajustes e correções sem custo durante o primeiro mês depois da entrega."],
-  ["Domínio e hospedagem por 1 ano", "O primeiro ano é por minha conta. Depois disso, há uma taxa para renovar por mais um ano."],
+  ["Domínio e hospedagem por 1 ano", "O primeiro ano é por minha conta. Depois, a renovação é anual e o valor já vem informado na proposta, antes de começar."],
 ] as const;
 
 export const planoMensal = {
   titulo: "Manutenção mensal",
   preco: "R$ 99,90",
-  texto: "Opcional. Para quem quer manutenções frequentes e alguém cuidando do site no dia a dia.",
-  inclusos: ["Manutenções frequentes", "Gestão do site"],
+  texto: "Opcional. Para ter alguém cuidando do site no dia a dia. Páginas ou funções novas são orçadas à parte.",
+  inclusos: ["Troca de textos, fotos e preços", "Correção de erros", "Atualizações e backup do site", "Acompanhamento do site no ar", "Suporte pelo WhatsApp"],
 };
 
 // Perguntas frequentes. As respostas usam só o que já está definido nas seções de preços e processo.
@@ -107,8 +107,8 @@ export const perguntas = [
   ["Quanto custa um projeto?", "Landing page a partir de R$ 297,90, site a partir de R$ 349,90 e app a partir de R$ 649,90. O valor final sai na proposta, depois de entender o que o projeto precisa."],
   ["Quanto tempo leva para ficar pronto?", "Em média, 1 semana para landing page, 15 dias para site e 1 mês para app. O prazo pode mudar conforme o serviço e fica combinado na proposta antes de começar."],
   ["Quais são as formas de pagamento?", "À vista com desconto, parcelado no cartão com as taxas da maquininha ou 50% na entrada e 50% na entrega."],
-  ["Domínio e hospedagem estão inclusos?", "Sim, o primeiro ano é por minha conta. Depois disso, há uma taxa para renovar por mais um ano."],
-  ["E se eu precisar de ajustes depois da entrega?", "O primeiro mês de manutenção é grátis. Depois, se quiser, pode assinar a manutenção mensal por R$ 99,90, com manutenções frequentes e gestão do site."],
+  ["Domínio e hospedagem estão inclusos?", "Sim, o primeiro ano é por minha conta. Depois, a renovação é anual e o valor já vem informado na proposta, antes de começar."],
+  ["E se eu precisar de ajustes depois da entrega?", "O primeiro mês de manutenção é grátis. Depois, se quiser, pode assinar a manutenção mensal por R$ 99,90, que inclui troca de textos, fotos e preços, correção de erros, atualizações, backup e suporte pelo WhatsApp."],
   ["Consigo acompanhar o projeto enquanto ele é feito?", "Sim. As telas são desenhadas e ajustadas com você antes do código, e durante o desenvolvimento você recebe prévias online para testar no celular."],
   ["O site funciona bem no celular?", "Sim. Todos os projetos são responsivos e se adaptam a celular, tablet e computador."],
 ] as const;

@@ -9,7 +9,7 @@
   --color-tinta-2: #151513;
   --color-papel: #f1ede4;
   --color-papel-2: #e6e1d5;
-  --color-cinza: #8a877f;
+  --color-cinza: #aaa69d;
   --color-linha: #2a2926;
   --color-linha-clara: #cfc9bb;
   --color-brasa: #ff4d1c;
@@ -29,8 +29,8 @@
   }
 }
 
-html.lenis, html.lenis body { height: auto; }
-.lenis.lenis-smooth { scroll-behavior: auto !important; }
+/* Rolagem nativa: só os links do menu deslizam até a seção, descontando a altura do topo fixo. */
+html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
 
 body {
   background: var(--color-tinta);
@@ -53,8 +53,8 @@ body::after {
 
 .rotulo {
   font-family: var(--font-mono), monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
@@ -64,5 +64,6 @@ body::after {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
