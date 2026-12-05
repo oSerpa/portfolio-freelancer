@@ -89,3 +89,16 @@ export const formasPagamento = [
   ["Parcelado no cartão", "Parcele o valor total com as taxas da maquininha."],
   ["50% + 50%", "Metade na entrada e a outra metade na entrega."],
 ] as const;
+
+// O que acontece depois da entrega.
+export const posEntrega = [
+  ["Manutenção grátis no 1º mês", "Ajustes e correções sem custo durante o primeiro mês depois da entrega."],
+  ["Domínio e hospedagem por 1 ano", "O primeiro ano é por minha conta. Depois disso, há uma taxa para renovar por mais um ano."],
+] as const;
+
+export const planoMensal = {
+  titulo: "Manutenção mensal",
+  preco: "R$ 99,90",
+  texto: "Opcional. Para quem quer manutenções frequentes e alguém cuidando do site no dia a dia.",
+  inclusos: ["Manutenções frequentes", "Gestão do site"],
+};
