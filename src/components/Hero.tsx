@@ -4,7 +4,7 @@ import { motion, useScroll, useTransform } from "motion/react";
 import { useRef } from "react";
 import TextoRevelado from "./fx/TextoRevelado";
 import Magnetico from "./fx/Magnetico";
-import CodigoAoVivo from "./CodigoAoVivo";
+import PainelPlanos from "./PainelPlanos";
 import { site, linkWhatsApp } from "@/data/site";
 
 export default function Hero() {
@@ -44,9 +44,9 @@ export default function Hero() {
           atraso={0.3}
           className="font-display mt-8 text-[clamp(2.75rem,8.5vw,8.5rem)] font-semibold leading-[0.92] tracking-[-0.035em]"
           linhas={[
-            { texto: "Sites que fazem" },
-            { texto: "seu negócio" },
-            { texto: "ser lembrado.", className: "text-brasa" },
+            { texto: "Landing pages," },
+            { texto: "sites e apps" },
+            { texto: "pro seu negócio.", className: "text-brasa" },
           ]}
         />
 
@@ -67,7 +67,7 @@ export default function Hero() {
             </div>
           </motion.div>
           <motion.div initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.2, duration: 0.9, ease: [0.22, 1, 0.36, 1] }}>
-            <CodigoAoVivo />
+            <PainelPlanos />
           </motion.div>
         </div>
       </motion.div>
