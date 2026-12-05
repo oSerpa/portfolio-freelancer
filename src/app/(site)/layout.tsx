@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import RolagemSuave from "@/components/fx/RolagemSuave";
 import BarraProgresso from "@/components/fx/BarraProgresso";
 import Cursor from "@/components/fx/Cursor";
+import WhatsAppFlutuante from "@/components/WhatsAppFlutuante";
 
 export default function SiteLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
@@ -13,6 +14,7 @@ export default function SiteLayout({ children }: Readonly<{ children: React.Reac
       <Header />
       <main>{children}</main>
       <Footer />
+      <WhatsAppFlutuante />
     </>
   );
 }
