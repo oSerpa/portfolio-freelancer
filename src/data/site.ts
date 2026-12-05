@@ -19,6 +19,7 @@ export function linkWhatsApp(mensagem = "Olá, Serpa! Vim pelo seu site e quero 
 export const navegacao = [
   { href: "#servicos", label: "Serviços" },
   { href: "#modelos", label: "Modelos" },
+  { href: "#precos", label: "Preços" },
   { href: "#laboratorio", label: "Laboratório" },
   { href: "#processo", label: "Processo" },
   { href: "#orcamento", label: "Orçamento" },
