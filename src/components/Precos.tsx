@@ -16,7 +16,7 @@ export default function Precos() {
         <RotuloSecao numero="03" nome="Preços" />
         <div>
           <h2 className="font-display text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[0.95] tracking-tight">Quanto custa e quanto demora</h2>
-          <p className="mt-4 max-w-xl text-papel/65">Valores iniciais para você ter uma ideia antes de conversar. O preço final sai depois de entender o que o projeto precisa.</p>
+          <p className="mt-4 max-w-xl text-papel/75">Valores iniciais para você ter uma ideia antes de conversar. O preço final sai depois de entender o que o projeto precisa.</p>
         </div>
       </div>
 
@@ -50,7 +50,7 @@ export default function Precos() {
           {formasPagamento.map(([t, d]) => (
             <div key={t} className="border border-linha bg-tinta-2 p-6 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.85)]">
               <p className="font-display text-xl font-semibold">{t}</p>
-              <p className="mt-2 text-papel/65">{d}</p>
+              <p className="mt-2 text-papel/75">{d}</p>
             </div>
           ))}
         </div>
@@ -61,7 +61,7 @@ export default function Precos() {
           {posEntrega.map(([t, d]) => (
             <div key={t} className="border border-linha bg-tinta-2 p-6 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.85)]">
               <p className="font-display text-xl font-semibold">{t}</p>
-              <p className="mt-2 text-papel/65">{d}</p>
+              <p className="mt-2 text-papel/75">{d}</p>
             </div>
           ))}
           <div className="flex flex-col border border-brasa bg-tinta-2 p-6 shadow-[0_24px_60px_-20px_rgba(255,77,28,0.35)]">
@@ -69,7 +69,7 @@ export default function Precos() {
               <p className="font-display text-xl font-semibold">{planoMensal.titulo}</p>
               <p className="font-display text-2xl font-semibold whitespace-nowrap text-brasa">{planoMensal.preco}<span className="text-sm text-cinza">/mês</span></p>
             </div>
-            <p className="mt-2 text-papel/65">{planoMensal.texto}</p>
+            <p className="mt-2 text-papel/75">{planoMensal.texto}</p>
             <ul className="rotulo mt-4 space-y-2 text-papel/80">
               {planoMensal.inclusos.map((it) => <li key={it}>→ {it}</li>)}
             </ul>

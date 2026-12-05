@@ -6,7 +6,6 @@ import RotuloSecao from "./RotuloSecao";
 const canais = [
   { nome: "WhatsApp", valor: site.whatsappExibicao, href: linkWhatsApp(), externo: true },
   { nome: "E-mail", valor: site.email, href: `mailto:${site.email}`, externo: false },
-  { nome: "GitHub", valor: "@" + site.github.split("/").pop(), href: site.github, externo: true },
 ];
 
 export default function Contato() {

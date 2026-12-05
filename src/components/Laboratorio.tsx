@@ -52,7 +52,7 @@ function Responsivo() {
           <div className="grid gap-4 p-4 @2xl:grid-cols-2 @2xl:items-center @2xl:p-8">
             <div>
               <h4 className="font-display text-2xl font-bold leading-tight @2xl:text-4xl">Café especial torrado toda semana</h4>
-              <p className="mt-2 text-sm text-tinta/60">Grãos selecionados direto do produtor.</p>
+              <p className="mt-2 text-sm text-tinta/75">Grãos selecionados direto do produtor.</p>
               <span className="mt-4 inline-block bg-brasa px-4 py-2 text-sm font-semibold">Pedir agora</span>
             </div>
             <div className="aspect-video bg-[linear-gradient(135deg,#7c4a2d,#d9a066)]" />
@@ -85,7 +85,7 @@ export default function Laboratorio() {
           <RotuloSecao numero="04" nome="Na prática" />
           <div>
             <TextoRevelado className="font-display text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[0.95] tracking-tight" linhas={[{ texto: "Teste antes" }, { texto: "de contratar.", className: "text-brasa" }]} />
-            <p className="mt-6 max-w-xl text-papel/65">Três coisas que todo cliente seu vai usar: o site certinho no celular, um botão que leva direto para o seu WhatsApp e um formulário que não deixa ninguém desistir no meio.</p>
+            <p className="mt-6 max-w-xl text-papel/75">Três coisas que todo cliente seu vai usar: o site certinho no celular, um botão que leva direto para o seu WhatsApp e um formulário que não deixa ninguém desistir no meio.</p>
           </div>
         </div>
 

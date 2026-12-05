@@ -31,7 +31,7 @@ export default function PainelPlanos() {
             >
               <div className="min-w-0">
                 <p className="font-display text-xl font-semibold transition-colors md:text-2xl group-hover:text-brasa">{p.titulo}</p>
-                <p className="mt-1 text-sm text-papel/60">{p.inclusos.slice(0, 2).join(" · ")}</p>
+                <p className="mt-1 text-sm text-papel/75">{p.inclusos.slice(0, 2).join(" · ")}</p>
               </div>
               <div className="text-right">
                 <p className="font-display text-xl font-semibold tracking-tight md:text-2xl">{p.preco}</p>
