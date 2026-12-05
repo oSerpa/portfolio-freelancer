@@ -1,14 +1,12 @@
 // Tipos e regras do formulário de orçamento, usados no navegador e no servidor.
 
 export const tiposProjeto = ["Landing Page", "Site", "App", "Outro"] as const;
-export const prazos = ["Urgente (até 2 semanas)", "Em até 1 mês", "Em até 3 meses", "Sem pressa"] as const;
 
 export type Orcamento = {
   nome: string;
   email: string;
   whatsapp: string;
   tipo: string;
-  prazo: string;
   descricao: string;
 };
 
@@ -30,7 +28,6 @@ export function resumoTexto(o: Orcamento) {
     `E-mail: ${o.email}`,
     o.whatsapp ? `WhatsApp: ${o.whatsapp}` : null,
     `Tipo: ${o.tipo}`,
-    o.prazo ? `Prazo: ${o.prazo}` : null,
     ``,
     o.descricao,
   ]
