@@ -1,7 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "motion/react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { linkWhatsApp } from "@/data/site";
 import { tiposProjeto, validar, resumoTexto, type Orcamento } from "@/lib/orcamento";
 
@@ -34,6 +34,16 @@ export default function FormOrcamento() {
   const [estado, setEstado] = useState<Estado>("editando");
   const [erro, setErro] = useState<string | null>(null);
   const [isca, setIsca] = useState("");
+
+  // Os cards de preço avisam qual tipo de projeto deixar marcado.
+  useEffect(() => {
+    const escolher = (e: Event) => {
+      setDados((d) => ({ ...d, tipo: (e as CustomEvent<string>).detail }));
+      setEstado("editando");
+    };
+    window.addEventListener("escolher-tipo", escolher);
+    return () => window.removeEventListener("escolher-tipo", escolher);
+  }, []);
 
   const set = (campo: keyof Orcamento, v: string) => setDados((d) => ({ ...d, [campo]: v }));
   const mudar = (campo: keyof Orcamento) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => set(campo, e.target.value);

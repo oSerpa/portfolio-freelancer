@@ -55,3 +55,37 @@ export const modelos: Record<Categoria, Modelo[]> = {
     { nome: "Rastreador de hábitos", segmento: "Bem-estar", descricao: "Metas diárias, sequência de dias e estatísticas.", tecnologias: ["React Native", "TypeScript"], cor: "from-pink-400 to-purple-700", href: "/modelos/habitos" },
   ],
 };
+
+// Seção de preços. Os valores são "a partir de" e o prazo é médio.
+export const planos = [
+  {
+    titulo: "Landing Page",
+    tipo: "Landing Page",
+    preco: "R$ 297,90",
+    prazo: "1 semana",
+    destaque: true,
+    inclusos: ["Página única responsiva", "Botão de WhatsApp e formulário", "Publicação no ar"],
+  },
+  {
+    titulo: "Site",
+    tipo: "Site",
+    preco: "R$ 349,90",
+    prazo: "15 dias",
+    destaque: false,
+    inclusos: ["Várias páginas", "SEO básico", "Design responsivo", "Publicação no ar"],
+  },
+  {
+    titulo: "App",
+    tipo: "App",
+    preco: "R$ 649,90",
+    prazo: "1 mês",
+    destaque: false,
+    inclusos: ["Web ou mobile", "Login e banco de dados", "Prévias para testar durante o desenvolvimento"],
+  },
+];
+
+export const formasPagamento = [
+  ["À vista com desconto", "Pagando o valor total de uma vez, você ganha desconto."],
+  ["Parcelado no cartão", "Parcele o valor total com as taxas da maquininha."],
+  ["50% + 50%", "Metade na entrada e a outra metade na entrega."],
+] as const;
