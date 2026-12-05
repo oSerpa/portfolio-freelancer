@@ -20,7 +20,7 @@ export const navegacao = [
   { href: "#servicos", label: "Serviços" },
   { href: "#modelos", label: "Modelos" },
   { href: "#precos", label: "Preços" },
-  { href: "#laboratorio", label: "Laboratório" },
+  { href: "#laboratorio", label: "Na prática" },
   { href: "#processo", label: "Processo" },
   { href: "#duvidas", label: "Dúvidas" },
   { href: "#orcamento", label: "Orçamento" },
