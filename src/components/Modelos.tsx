@@ -7,8 +7,21 @@ import TextoRevelado from "./fx/TextoRevelado";
 import Previa from "./Previa";
 import { modelos, type Categoria } from "@/data/conteudo";
 import RotuloSecao from "./RotuloSecao";
+import { PREFIXO_MODELO } from "@/lib/orcamento";
+import { linkWhatsApp } from "@/data/site";
 
 const categorias = Object.keys(modelos) as Categoria[];
+
+const tipoDaCategoria: Record<Categoria, string> = { "Landing Pages": "Landing Page", Apps: "App", Sites: "Site" };
+
+// Marca o tipo no formulário de orçamento e já escreve de qual modelo o cliente veio.
+function quero(categoria: Categoria, nome: string) {
+  window.dispatchEvent(
+    new CustomEvent("escolher-tipo", {
+      detail: { tipo: tipoDaCategoria[categoria], descricao: `${PREFIXO_MODELO} "${nome}". ` },
+    }),
+  );
+}
 
 function inclinar(e: React.PointerEvent<HTMLElement>) {
   if (e.pointerType !== "mouse") return;
@@ -35,6 +48,7 @@ export default function Modelos() {
               linhas={[{ texto: "Modelos que" }, { texto: "funcionam de verdade." }]}
             />
             <p className="mt-6 max-w-xl text-papel/65">Cada modelo abre uma página real funcionando. Abra, clique, teste no celular. Qualquer uma pode virar ponto de partida para o seu projeto.</p>
+            <p className="rotulo mt-4 text-cinza">São demonstrações feitas por mim. Nomes, marcas e dados são fictícios.</p>
           </div>
         </div>
 
@@ -93,6 +107,13 @@ export default function Modelos() {
                   <p className="rotulo text-cinza">0{i + 1} · {m.segmento}</p>
                   <h3 className="font-display mt-2 text-2xl font-semibold">{m.nome}</h3>
                   <p className="mt-2 text-sm text-papel/60">{m.descricao}</p>
+                  <a
+                    href="#orcamento"
+                    onClick={() => quero(ativa, m.nome)}
+                    className="mt-4 inline-flex border border-linha px-4 py-2 text-sm font-semibold transition-colors hover:border-brasa hover:text-brasa"
+                  >
+                    Quero um assim →
+                  </a>
                 </div>
                 <Link href={m.href ?? "#"} aria-label={`Abrir ${m.nome}`} className="flex h-11 w-11 shrink-0 items-center justify-center border border-linha transition group-hover:border-brasa group-hover:bg-brasa group-hover:text-tinta">↗</Link>
               </div>
@@ -100,6 +121,26 @@ export default function Modelos() {
           ))}
         </motion.div>
       </AnimatePresence>
+
+      <div className="mx-auto mt-16 max-w-[1400px] px-5 md:px-8">
+        <div className="flex flex-col gap-6 border border-linha bg-tinta-2 p-8 md:flex-row md:items-center md:justify-between md:p-10">
+          <div>
+            <p className="font-display text-2xl font-semibold md:text-3xl">Não achou o seu ramo aqui?</p>
+            <p className="mt-2 max-w-xl text-papel/65">Os modelos são só exemplos. Me conte o que o seu negócio precisa e eu monto do zero.</p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <a href="#orcamento" className="bg-brasa px-6 py-3 font-semibold text-tinta transition-colors hover:bg-papel">Pedir orçamento</a>
+            <a
+              href={linkWhatsApp("Olá, Serpa! Vi os modelos no seu site e quero conversar sobre um projeto.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border border-linha px-6 py-3 font-semibold transition-colors hover:border-brasa hover:text-brasa"
+            >
+              Chamar no WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
     </section>
   );
 }

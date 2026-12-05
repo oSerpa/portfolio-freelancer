@@ -3,7 +3,7 @@
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useState } from "react";
 import { linkWhatsApp } from "@/data/site";
-import { tiposProjeto, validar, resumoTexto, type Orcamento } from "@/lib/orcamento";
+import { PREFIXO_MODELO, tiposProjeto, validar, resumoTexto, type Orcamento } from "@/lib/orcamento";
 
 const vazio: Orcamento = { nome: "", email: "", whatsapp: "", tipo: "", descricao: "" };
 type Estado = "editando" | "enviando" | "enviado" | "falhou";
@@ -35,10 +35,12 @@ export default function FormOrcamento() {
   const [erro, setErro] = useState<string | null>(null);
   const [isca, setIsca] = useState("");
 
-  // Os cards de preço avisam qual tipo de projeto deixar marcado.
+  // Os cards de preço e de modelos avisam qual tipo deixar marcado (e, nos modelos, já escrevem o começo da descrição).
   useEffect(() => {
     const escolher = (e: Event) => {
-      setDados((d) => ({ ...d, tipo: (e as CustomEvent<string>).detail }));
+      const det = (e as CustomEvent<string | { tipo: string; descricao?: string }>).detail;
+      const { tipo, descricao } = typeof det === "string" ? { tipo: det, descricao: undefined } : det;
+      setDados((d) => ({ ...d, tipo, descricao: descricao && (!d.descricao.trim() || d.descricao.startsWith(PREFIXO_MODELO)) ? descricao : d.descricao }));
       setEstado("editando");
     };
     window.addEventListener("escolher-tipo", escolher);
