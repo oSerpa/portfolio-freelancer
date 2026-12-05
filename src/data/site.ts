@@ -4,7 +4,7 @@ export const site = {
   marca: "serpa.dev",
   titulo: "Sites, apps e landing pages sob medida",
   descricao:
-    "Desenvolvedor freelancer. Crio sites, aplicativos e landing pages com design próprio, animações e código feito para carregar rápido e trazer clientes.",
+    "Para clínicas, lojas, restaurantes e quem presta serviço. Faço do zero a sua página, site ou app, com botão de WhatsApp e formulário para o cliente chegar até você. E você fala direto comigo, do orçamento à entrega.",
   cidade: "Brasília",
   email: "felipeserpadesouza93@gmail.com",
   whatsapp: "5561920021863",
