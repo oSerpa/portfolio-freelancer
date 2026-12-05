@@ -22,5 +22,6 @@ export const navegacao = [
   { href: "#precos", label: "Preços" },
   { href: "#laboratorio", label: "Laboratório" },
   { href: "#processo", label: "Processo" },
+  { href: "#duvidas", label: "Dúvidas" },
   { href: "#orcamento", label: "Orçamento" },
 ];
