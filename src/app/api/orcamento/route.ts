@@ -33,6 +33,7 @@ export async function POST(req: Request) {
     ["E-mail", o.email],
     ["WhatsApp", o.whatsapp || "não informado"],
     ["Tipo de projeto", o.tipo],
+    ["Investimento", o.investimento || "não informado"],
   ];
 
   const html = `

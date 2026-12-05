@@ -39,7 +39,7 @@ export default function Faq() {
                       transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
                       className="overflow-hidden"
                     >
-                      <p className="max-w-2xl pb-6 text-papel/65">{r}</p>
+                      <p className="max-w-2xl pb-6 text-papel/75">{r}</p>
                     </motion.div>
                   )}
                 </AnimatePresence>
