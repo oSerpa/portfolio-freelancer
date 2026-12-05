@@ -122,7 +122,7 @@ export default function FormularioInteligente() {
       <motion.div initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} className="flex min-h-80 flex-col items-center justify-center border border-linha p-8 text-center">
         <span className="flex h-14 w-14 items-center justify-center rounded-full bg-emerald-400 text-2xl text-tinta">✓</span>
         <p className="font-display mt-5 text-2xl font-semibold">Tudo certo, {c.nome.split(" ")[0]}.</p>
-        <p className="mt-2 text-sm text-papel/60">Nada foi enviado, é só uma demonstração.</p>
+        <p className="mt-2 text-sm text-papel/75">Nada foi enviado, é só uma demonstração.</p>
         <button onClick={() => { setC(vazio); setTocados({}); setAvisoCep(""); setEnviado(false); }} className="mt-6 border border-linha px-4 py-2 font-mono text-sm hover:border-brasa hover:text-brasa">Recomeçar</button>
       </motion.div>
     );
@@ -153,7 +153,7 @@ export default function FormularioInteligente() {
           <div className="mt-3 h-1.5 bg-linha">
             <motion.div animate={{ width: `${(preenchidos / total) * 100}%` }} className="h-full bg-brasa" />
           </div>
-          <ul className="mt-5 space-y-1.5 text-xs text-papel/60">
+          <ul className="mt-5 space-y-1.5 text-xs text-papel/75">
             <li>Pontos e traços entram sozinhos</li>
             <li>Avisa na hora se o CPF estiver errado</li>
             <li>Digitou o CEP, o endereço aparece</li>

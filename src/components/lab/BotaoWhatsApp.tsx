@@ -96,7 +96,7 @@ export default function BotaoWhatsApp() {
         </div>
 
         <div className="flex flex-col justify-between gap-6 border border-linha bg-tinta p-5">
-          <ul className="space-y-2 text-sm text-papel/65">
+          <ul className="space-y-2 text-sm text-papel/75">
             <li>O cliente toca no botão e já cai na conversa com você.</li>
             <li>A mensagem chega pronta, sem ele precisar digitar nada.</li>
             <li>Fica visível em todas as páginas, sem atrapalhar a leitura.</li>

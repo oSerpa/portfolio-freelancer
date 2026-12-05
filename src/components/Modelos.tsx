@@ -47,7 +47,7 @@ export default function Modelos() {
               className="font-display text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[0.95] tracking-tight"
               linhas={[{ texto: "Modelos que" }, { texto: "funcionam de verdade." }]}
             />
-            <p className="mt-6 max-w-xl text-papel/65">Cada modelo abre uma página real funcionando. Abra, clique, teste no celular. Qualquer uma pode virar ponto de partida para o seu projeto.</p>
+            <p className="mt-6 max-w-xl text-papel/75">Cada modelo abre uma página real funcionando. Abra, clique, teste no celular. Qualquer uma pode virar ponto de partida para o seu projeto.</p>
             <p className="rotulo mt-4 text-cinza">São demonstrações feitas por mim. Nomes, marcas e dados são fictícios.</p>
           </div>
         </div>
@@ -106,7 +106,7 @@ export default function Modelos() {
                 <div>
                   <p className="rotulo text-cinza">0{i + 1} · {m.segmento}</p>
                   <h3 className="font-display mt-2 text-2xl font-semibold">{m.nome}</h3>
-                  <p className="mt-2 text-sm text-papel/60">{m.descricao}</p>
+                  <p className="mt-2 text-sm text-papel/75">{m.descricao}</p>
                   <a
                     href="#orcamento"
                     onClick={() => quero(ativa, m.nome)}
@@ -126,7 +126,7 @@ export default function Modelos() {
         <div className="flex flex-col gap-6 border border-linha bg-tinta-2 p-8 md:flex-row md:items-center md:justify-between md:p-10">
           <div>
             <p className="font-display text-2xl font-semibold md:text-3xl">Não achou o seu ramo aqui?</p>
-            <p className="mt-2 max-w-xl text-papel/65">Os modelos são só exemplos. Me conte o que o seu negócio precisa e eu monto do zero.</p>
+            <p className="mt-2 max-w-xl text-papel/75">Os modelos são só exemplos. Me conte o que o seu negócio precisa e eu monto do zero.</p>
           </div>
           <div className="flex flex-wrap gap-3">
             <a href="#orcamento" className="bg-brasa px-6 py-3 font-semibold text-tinta transition-colors hover:bg-papel">Pedir orçamento</a>
