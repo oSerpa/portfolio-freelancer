@@ -4,6 +4,7 @@ import Modelos from "@/components/Modelos";
 import Precos from "@/components/Precos";
 import Laboratorio from "@/components/Laboratorio";
 import Processo from "@/components/Processo";
+import Faq from "@/components/Faq";
 import Contato from "@/components/Contato";
 
 export default function Home() {
@@ -15,6 +16,7 @@ export default function Home() {
       <Precos />
       <Laboratorio />
       <Processo />
+      <Faq />
       <Contato />
     </>
   );
