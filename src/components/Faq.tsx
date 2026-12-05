@@ -12,7 +12,7 @@ export default function Faq() {
   return (
     <section id="duvidas" className="mx-auto max-w-[1400px] px-5 py-24 md:px-8 md:py-36">
       <div className="grid gap-8 md:grid-cols-[1fr_2fr]">
-        <div>
+        <div className="md:sticky md:top-28 md:self-start">
           <RotuloSecao numero="06" nome="Dúvidas" />
           <h2 className="font-display mt-6 text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[0.95] tracking-tight">Perguntas frequentes</h2>
         </div>
