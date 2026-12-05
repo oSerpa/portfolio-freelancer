@@ -2,7 +2,7 @@
 
 import Revelar from "./fx/Revelar";
 import RotuloSecao from "./RotuloSecao";
-import { planos, formasPagamento } from "@/data/conteudo";
+import { planos, formasPagamento, posEntrega, planoMensal } from "@/data/conteudo";
 
 // Avisa o formulário de orçamento qual tipo de projeto deixar marcado.
 function pedir(tipo: string) {
@@ -53,6 +53,27 @@ export default function Precos() {
               <p className="mt-2 text-papel/65">{d}</p>
             </div>
           ))}
+        </div>
+      </Revelar>
+      <Revelar className="mt-16 border-t border-linha pt-10">
+        <p className="rotulo mb-6 text-cinza">Depois da entrega</p>
+        <div className="grid gap-6 md:grid-cols-3">
+          {posEntrega.map(([t, d]) => (
+            <div key={t} className="border border-linha bg-tinta-2 p-6 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.85)]">
+              <p className="font-display text-xl font-semibold">{t}</p>
+              <p className="mt-2 text-papel/65">{d}</p>
+            </div>
+          ))}
+          <div className="flex flex-col border border-brasa bg-tinta-2 p-6 shadow-[0_24px_60px_-20px_rgba(255,77,28,0.35)]">
+            <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+              <p className="font-display text-xl font-semibold">{planoMensal.titulo}</p>
+              <p className="font-display text-2xl font-semibold whitespace-nowrap text-brasa">{planoMensal.preco}<span className="text-sm text-cinza">/mês</span></p>
+            </div>
+            <p className="mt-2 text-papel/65">{planoMensal.texto}</p>
+            <ul className="rotulo mt-4 space-y-2 text-papel/80">
+              {planoMensal.inclusos.map((it) => <li key={it}>→ {it}</li>)}
+            </ul>
+          </div>
         </div>
       </Revelar>
     </section>
