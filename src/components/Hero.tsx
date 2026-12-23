@@ -64,6 +64,9 @@ export default function Hero() {
               <a href={linkWhatsApp()} target="_blank" rel="noopener noreferrer" className="rotulo border-b border-cinza pb-1 text-papel transition hover:border-brasa hover:text-brasa">
                 Chamar no WhatsApp
               </a>
+              <a href="#previa" className="rotulo border-b border-cinza pb-1 text-papel transition hover:border-brasa hover:text-brasa">
+                Ver uma prévia com o meu nome
+              </a>
             </div>
           </motion.div>
           <motion.div initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.2, duration: 0.9, ease: [0.22, 1, 0.36, 1] }}>

@@ -3,6 +3,7 @@
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useState } from "react";
 import { linkWhatsApp } from "@/data/site";
+import { PREFIXO_PREVIA } from "@/lib/previa";
 import { PREFIXO_MODELO, faixasInvestimento, tiposProjeto, validar, resumoTexto, type Orcamento } from "@/lib/orcamento";
 
 const vazio: Orcamento = { nome: "", email: "", whatsapp: "", tipo: "", investimento: "", descricao: "" };
@@ -35,12 +36,12 @@ export default function FormOrcamento() {
   const [erro, setErro] = useState<string | null>(null);
   const [isca, setIsca] = useState("");
 
-  // Os cards de preço e de modelos avisam qual tipo deixar marcado (e, nos modelos, já escrevem o começo da descrição).
+  // Os cards de preço, os modelos e a prévia avisam qual tipo deixar marcado (e, nos dois últimos, já escrevem o começo da descrição).
   useEffect(() => {
     const escolher = (e: Event) => {
       const det = (e as CustomEvent<string | { tipo: string; descricao?: string }>).detail;
       const { tipo, descricao } = typeof det === "string" ? { tipo: det, descricao: undefined } : det;
-      setDados((d) => ({ ...d, tipo, descricao: descricao && (!d.descricao.trim() || d.descricao.startsWith(PREFIXO_MODELO)) ? descricao : d.descricao }));
+      setDados((d) => ({ ...d, tipo, descricao: descricao && (!d.descricao.trim() || [PREFIXO_MODELO, PREFIXO_PREVIA].some((p) => d.descricao.startsWith(p))) ? descricao : d.descricao }));
       setEstado("editando");
     };
     window.addEventListener("escolher-tipo", escolher);
