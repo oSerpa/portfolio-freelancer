@@ -15,7 +15,7 @@ const etapas = [
 export default function Processo() {
   return (
     <section id="processo" className="mx-auto max-w-[1400px] px-5 py-24 md:px-8 md:py-32">
-      <RotuloSecao numero="05" nome="Processo" />
+      <RotuloSecao numero="06" nome="Processo" />
       <h2 className="font-display mt-4 text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[0.95] tracking-tight">Como trabalhamos</h2>
 
       <ol className="mt-12 grid gap-px md:grid-cols-5 md:gap-6">

@@ -13,7 +13,7 @@ export default function Precos() {
   return (
     <section id="precos" className="mx-auto max-w-[1400px] px-5 py-24 md:px-8 md:py-36">
       <div className="grid gap-8 md:grid-cols-[1fr_2fr]">
-        <RotuloSecao numero="03" nome="Preços" />
+        <RotuloSecao numero="04" nome="Preços" />
         <div>
           <h2 className="font-display text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[0.95] tracking-tight">Quanto custa e quanto demora</h2>
           <p className="mt-4 max-w-xl text-papel/75">Valores iniciais para você ter uma ideia antes de conversar. O preço final sai depois de entender o que o projeto precisa.</p>
