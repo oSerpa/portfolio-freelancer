@@ -82,7 +82,7 @@ export default function Laboratorio() {
     <section id="laboratorio" className="border-y border-linha bg-tinta-2/40">
       <div className="mx-auto max-w-[1400px] px-5 py-24 md:px-8 md:py-36">
         <div className="grid gap-8 md:grid-cols-[1fr_2fr]">
-          <RotuloSecao numero="04" nome="Na prática" />
+          <RotuloSecao numero="05" nome="Na prática" />
           <div>
             <TextoRevelado className="font-display text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[0.95] tracking-tight" linhas={[{ texto: "Teste antes" }, { texto: "de contratar.", className: "text-brasa" }]} />
             <p className="mt-6 max-w-xl text-papel/75">Três coisas que todo cliente seu vai usar: o site certinho no celular, um botão que leva direto para o seu WhatsApp e um formulário que não deixa ninguém desistir no meio.</p>

@@ -44,7 +44,7 @@ export default function Header() {
             )}
           </AnimatePresence>
         </div>
-        <nav className="hidden items-center gap-6 lg:flex">
+        <nav className="hidden items-center gap-4 lg:flex xl:gap-6">
           {navegacao.map((item, i) => {
             const ativo = item.href === `#${atual}`;
             return (
