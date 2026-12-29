@@ -1,5 +1,6 @@
 import Hero from "@/components/Hero";
 import Servicos from "@/components/Servicos";
+import SuaPrevia from "@/components/SuaPrevia";
 import Modelos from "@/components/Modelos";
 import Precos from "@/components/Precos";
 import Laboratorio from "@/components/Laboratorio";
@@ -12,6 +13,7 @@ export default function Home() {
     <>
       <Hero />
       <Servicos />
+      <SuaPrevia />
       <Modelos />
       <Precos />
       <Laboratorio />
